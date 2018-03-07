@@ -1,0 +1,1 @@
+search jobs, resume tips,  Government, Latest, 2017, Jobs in Pakistan, Pakistan Jobs, Pakistan, Jobs, Job, Karachi, Lahore, Rawalpindi, Islamabad, Peshawar, Ads, Advertisements, Jang, Express, Nawa-i-Waqt, The News, Dawn, The Nation Jobs in Government,  [JTS Jobs 2018](https://www.newpakjobs.com/search/label/JTS)
